@@ -1,0 +1,222 @@
+[
+  {
+    "id": "t1",
+    "category": "top",
+    "slot": "top",
+    "shape": "henley",
+    "name": "Long-Sleeve Henley",
+    "brand": "Zara",
+    "price": 25.9,
+    "color": "#1F2F4D",
+    "url": "https://www.zara.com/us/en/long-sleeve-henley-t-shirt-p04174666.html?v1=562905082"
+  },
+  {
+    "id": "t2",
+    "category": "top",
+    "slot": "top",
+    "shape": "crop",
+    "name": "Short-Sleeve Crop Top",
+    "brand": "PrettyLittleThing",
+    "price": 6.9,
+    "color": "#111111",
+    "url": "https://www.prettylittlething.us/product/basic-slinky-short-sleeve-crop-top_plt13361?colour=black"
+  },
+  {
+    "id": "t3",
+    "category": "top",
+    "slot": "top",
+    "shape": "tee",
+    "name": "Classic T-Shirt",
+    "brand": "Aritzia",
+    "price": 28.0,
+    "color": "#6B4423",
+    "url": "https://www.aritzia.com/us/en/product/interlock-cotton-function-t-shirt/124059092.html?color=18891"
+  },
+  {
+    "id": "t4",
+    "category": "top",
+    "slot": "top",
+    "shape": "tank",
+    "name": "Ribbed Tank Top",
+    "brand": "H&M",
+    "price": 12.99,
+    "color": "#6B7B3A",
+    "url": "https://www2.hm.com/en_us/productpage.1350497003.html"
+  },
+  {
+    "id": "b1",
+    "category": "bottom",
+    "slot": "bottom",
+    "shape": "wide",
+    "name": "Wide-Leg Trousers",
+    "brand": "Abercrombie & Fitch",
+    "price": 34.99,
+    "color": "#151515",
+    "url": "https://www.abercrombie.com/shop/us/p/a-and-f-sloane-crepe-tailored-wide-leg-pant-62502372?seq=03"
+  },
+  {
+    "id": "b2",
+    "category": "bottom",
+    "slot": "bottom",
+    "shape": "skinny",
+    "name": "Low-Rise Skinny Jeans",
+    "brand": "Motel Rocks",
+    "price": 59.0,
+    "color": "#24365C",
+    "url": "https://us.motelrocks.com/products/ultra-lr-strch-skinny-drk-rinse-blue?variant=46814206853319"
+  },
+  {
+    "id": "b3",
+    "category": "bottom",
+    "slot": "bottom",
+    "shape": "shorts",
+    "name": "Tailored Shorts",
+    "brand": "Princess Polly",
+    "price": 19.5,
+    "color": "#7A5230",
+    "url": "https://us.princesspolly.com/products/la-dulce-tailored-linen-micro-short-chocolate?variant=42010645626964"
+  },
+  {
+    "id": "b4",
+    "category": "bottom",
+    "slot": "bottom",
+    "shape": "jorts",
+    "name": "Light Wash Jorts",
+    "brand": "Cotton On",
+    "price": 30.0,
+    "color": "#8FB3D9",
+    "url": "https://cottonon.com/US/91-baggy-denim-jort/9360107374161.html"
+  },
+  {
+    "id": "s1",
+    "category": "shoes",
+    "slot": "shoes",
+    "shape": "heels",
+    "name": "Black Heels",
+    "brand": "Steve Madden",
+    "price": 129.95,
+    "color": "#111111",
+    "url": "https://www.stevemadden.com/products/davina-black-patent?variant=41272521359493"
+  },
+  {
+    "id": "s2",
+    "category": "shoes",
+    "slot": "shoes",
+    "shape": "sneakers",
+    "name": "White Sneakers",
+    "brand": "New Balance",
+    "price": 109.99,
+    "color": "#FFFFFF",
+    "url": "https://www.newbalance.com/pd/530/MR530EMA-D-075.html"
+  },
+  {
+    "id": "s3",
+    "category": "shoes",
+    "slot": "shoes",
+    "shape": "boots",
+    "name": "Knee-High Boots",
+    "brand": "Frye and Co.",
+    "price": 109.99,
+    "color": "#3B2314",
+    "url": "https://thefryeandco.com/products/miranda-14-dark-brown?variant=43904941424780"
+  },
+  {
+    "id": "s4",
+    "category": "shoes",
+    "slot": "shoes",
+    "shape": "flats",
+    "name": "Burgundy Flats",
+    "brand": "Dolce Vita",
+    "price": 135.0,
+    "color": "#800020",
+    "url": "https://www.dolcevita.com/products/ritla-captoe-ballet-flats-black-cherry-leather?variant=45123307831362"
+  },
+  {
+    "id": "g1",
+    "category": "bag",
+    "slot": "bag",
+    "shape": "tote",
+    "name": "Big Tote Bag",
+    "brand": "Kate Spade",
+    "price": 89.0,
+    "color": "#EFE3C8",
+    "url": "https://www.katespadeoutlet.com/products/gwen-tote-bag/KQ432-100.html"
+  },
+  {
+    "id": "g2",
+    "category": "bag",
+    "slot": "bag",
+    "shape": "mini",
+    "name": "Lilac Mini Bag",
+    "brand": "Coach",
+    "price": 159.0,
+    "color": "#B8A2E3",
+    "url": "https://www.coach.com/products/rainer-crossbody-bag-18-with-quilting/CEO22-IMORP.html"
+  },
+  {
+    "id": "e1",
+    "category": "eyewear",
+    "slot": "eyewear",
+    "shape": "oval",
+    "name": "Black Oval Sunglasses",
+    "brand": "WMP Eyewear",
+    "price": 49.0,
+    "color": "#111111",
+    "url": "https://www.wmpeyewear.com/products/esme?variant=42179740827737"
+  },
+  {
+    "id": "e2",
+    "category": "eyewear",
+    "slot": "eyewear",
+    "shape": "butterfly",
+    "name": "Butterfly Sunglasses",
+    "brand": "Macy's (Armani Exchange)",
+    "price": 66.0,
+    "color": "#5E1224",
+    "url": "https://www.macys.com/shop/product/armani-exchange-sunglasses-ax4173su?ID=28351539&swatchColor=Shiny+Bordeaux&swatchSize=56mm"
+  },
+  {
+    "id": "j1",
+    "category": "jewelry",
+    "slot": "necklace",
+    "shape": "necklace",
+    "name": "Silver Necklace",
+    "brand": "Pandora",
+    "price": 98.0,
+    "color": "#C4C8CE",
+    "url": "https://us.pandora.net/en/necklaces/pendant-necklaces/family-always-encircled-pendant-necklace/391455C01.html"
+  },
+  {
+    "id": "j3",
+    "category": "jewelry",
+    "slot": "necklace",
+    "shape": "necklace",
+    "name": "Gold Necklace",
+    "brand": "Gorjana",
+    "price": 68.0,
+    "color": "#D4AF37",
+    "url": "https://www.gorjana.com/products/shorebreak-necklace?variant=20823731044411"
+  },
+  {
+    "id": "j2",
+    "category": "jewelry",
+    "slot": "bracelet",
+    "shape": "bracelet",
+    "name": "Silver Bracelet",
+    "brand": "Pandora",
+    "price": 78.0,
+    "color": "#C4C8CE",
+    "url": "https://us.pandora.net/en/bracelets/tennis-bracelets/cuban-chain-bracelet/594367C00.html"
+  },
+  {
+    "id": "j4",
+    "category": "jewelry",
+    "slot": "bracelet",
+    "shape": "bracelet",
+    "name": "Gold Bracelet",
+    "brand": "Kate Spade",
+    "price": 48.0,
+    "color": "#D4AF37",
+    "url": "https://www.katespadeoutlet.com/products/sailor's-knot-hinge-bangle/KO226-700.html"
+  }
+]
