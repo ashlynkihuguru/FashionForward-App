@@ -4,7 +4,7 @@ A 2D virtual dress-up and styling web app for INST 630 (Fall 2026). Dress an ava
 pieces from real retailers, see brand, price and a link to each store, watch the outfit total
 update, and save looks to a lookbook.
 
-Live site: https://ashlynkihuguru.github.io/Final-final-app/
+Live site: https://ashlynkihuguru.github.io/FashionForward-App/
 
 ## Pages
 
